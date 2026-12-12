@@ -1,0 +1,16 @@
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.exe
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.deps.json
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.runtimeconfig.json
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.dll
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.pdb
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.AssemblyInfoInputs.cache
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.AssemblyInfo.cs
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.csproj.CoreCompileInputs.cache
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.dll
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\refint\OOP Session02 Assignment.dll
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.pdb
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Session02 Assignment.genruntimeconfig.cache
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\ref\OOP Session02 Assignment.dll
+D:\route\OOP Session02 Assignment\bin\Debug\net10.0\OOP Session02 Assignment.runtimeconfig.dev.json
+D:\route\OOP Session02 Assignment\obj\Debug\net10.0\OOP Sess.326F5D7D.Up2Date
